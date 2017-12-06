@@ -1,7 +1,7 @@
 ![](https://i.imgur.com/QWjOXn9.png)
 
 
-Its easy to download and install SteemPort Apps.
+Its easy to download and install SteemPort Apps. <br>
 (You don't need a rooted device or a side loader, and the Apps do not require any permissions.)
 
 [Download](https://github.com/techtek/steemport) one of the app files (APK) and after the download is finished open the downloaded file and install.
