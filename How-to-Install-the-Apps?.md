@@ -1,7 +1,9 @@
 # Installation instructions
 
 <center>
+
 ![](https://steemitimages.com/0x0/https://i.imgur.com/wD96kRA.png)
+
 </center>
 
 
