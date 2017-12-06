@@ -1,0 +1,18 @@
+Installation instructions
+
+Its easy to download and install SteemPort Apps.
+(You don't need a rooted device or a side loader, and the Apps do not require any permissions.)
+
+Download one of the app files (APK) and after the download is finished open the downloaded file and install.
+
+The only thing that may be needed is to enable in the Android settings menu "Developer mode" and / or "Allow installation of Apps from Unknown Sources" in the Security Settings menu of your device. After the installation of the Apps you can turn this option off again.
+(This is only needed if your device did not present this setting to you automatically when installing)
+
+This setting is needed because the SteemPort Apps are not available in the Google Play Store.
+
+
+
+# Installing on Android TV
+Download the App (APK) files with a PC, copy them on a USB stick, Put the USB stick in the Android TV device and it should pop up a file explorer that enables you to Install the Apps. (Or use ES File Explorer to install the APK files from your USB stick.)
+
+Done, the App is added to your Android TV home screen and is ready to use.
