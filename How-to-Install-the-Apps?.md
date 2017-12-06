@@ -17,4 +17,4 @@ Download the App (APK) files with a PC, copy them on a USB stick, Put the USB st
 
 Done, the App is added to your Android TV home screen and is ready to use.
 
-![](https://i.imgur.com/IYN6f5b.gif)
+![](https://steemit-production-imageproxy-web.s3.amazonaws.com/U5duLXNdtfEDU3gTek8xQcdsQMgVmi7)
