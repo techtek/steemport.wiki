@@ -10,9 +10,11 @@ The only thing that may be needed is to enable in the Android settings menu "Dev
 
 This setting is needed because the SteemPort Apps are not available in the Google Play Store.
 
-
+![](https://steemitimages.com/DQmPmvHzHu9XxGUijiA2qUh5zbNDBJrQaVptTr7cPFRjYBJ/image.png)
 
 # Installing on Android TV
 Download the App (APK) files with a PC, copy them on a USB stick, Put the USB stick in the Android TV device and it should pop up a file explorer that enables you to Install the Apps. (Or use ES File Explorer to install the APK files from your USB stick.)
 
 Done, the App is added to your Android TV home screen and is ready to use.
+
+![](https://steemitimages.com/0x0/https://i.imgur.com/IYN6f5b.gif)
