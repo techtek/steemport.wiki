@@ -1,8 +1,8 @@
 # Installation instructions
 
 
+![](https://i.imgur.com/QWjOXn9.png)
 
-<center>![](https://steemitimages.com/0x0/https://i.imgur.com/wD96kRA.png)</center>
 
 
 
