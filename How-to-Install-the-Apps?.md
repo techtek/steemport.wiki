@@ -1,10 +1,10 @@
 # Installation instructions
 
-<center>
 
-![](https://steemitimages.com/0x0/https://i.imgur.com/wD96kRA.png)
 
-</center>
+<center>![](https://steemitimages.com/0x0/https://i.imgur.com/wD96kRA.png)</center>
+
+
 
 
 Its easy to download and install SteemPort Apps.
