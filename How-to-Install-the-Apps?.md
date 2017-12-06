@@ -4,7 +4,7 @@
 Its easy to download and install SteemPort Apps. <br>
 
 
-[Download](https://github.com/techtek/steemport) one of the app files (APK) and after the download is finished open the downloaded file and follow the install instructions.
+[Download](https://github.com/techtek/steemport) one of the app files (APK) and after the download is finished open the downloaded file and follow the installation instructions.
 
 You don't need a rooted device or a side loader, and the Apps do not require any permissions.
 The only thing that may be needed is to enable in the Android settings menu "Developer mode" and / or "Allow installation of Apps from Unknown Sources" in the Security Settings menu of your device. After the installation of the Apps you can turn this option off again.
